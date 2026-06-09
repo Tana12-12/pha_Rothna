@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tana</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="script/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        @media only screen and (min-width: 976px) {
+            /* For desktop: */
+            .col-1 {
+                width: 8.33%;
+            }
+            .col-2 {
+                width: 16.66%;
+            }
+            .col-3 {
+                width: 25%;
+            }
+            .col-4 {
+                width: 33.33%;
+            }
+            .col-5 {
+                width: 41.66%;
+            }
+            .col-6 {
+                width: 50%;
+            }
+            .col-7 {
+                width: 58.33%;
+            }
+            .col-8 {
+                width: 66.66%;
+            }
+            .col-9 {
+                width: 75%;
+            }
+            .col-10 {
+                width: 83.33%;
+            }
+            .col-11 {
+                width: 91.66%;
+            }
+            .col-12 {
+                width: 100%;
+            }
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        .row::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+        
+        [class*="col-"] {
+            float: left;
+            padding: 15px;
+        }
+        .box{
+            border:1px solid rgb(43, 43, 255);
+            border-radius:8px;
+            padding:20px;
+            background-color:rgb(21, 21, 80);
+        }
+        .box2{
+            text-align: center;
+            border: 1px;
+            border-radius: 8px;
+            margin: 1%;
+            background-color:rgb(21, 21, 80);
+        }
+        .body{
+            background-color:  rgb(8, 1, 58);
+        }
+        .img{
+            display: flex;
+            align-items: center;
+            margin: 5%;
+        }
+        .img2{
+            color: rgb(247, 247, 247);
+            margin: 50px;
+            border: 1px solid rgb(22, 5, 114);
+            text-align: justify;
+            padding: 10px;
+            border-radius: 12px;
+            background-color: rgb(21, 21, 80);
+        }
+    </style>
+</head>
+<body class="body">
+    <header class="navbar navbar-expand-lg bg-dark navbar-dark">
+        <div class="container">
+            <a class="navbar-brand " href="#">My Portfolio</a>
+            <div class="navbar-collapse" >
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#project">Project</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <section id="home" style="height: 790px;color: aliceblue;">
+        <div class="row">
+            <div class="col-6" >
+                <h2 style="margin: 10px; position: absolute;top: 45%;">Hello!I"m Rothna </h2>
+                <p style="margin: 10px; position: absolute;top: 49%;">I am a student who learn web develope and using HTML,CSS,bootstrap and Javascript</p>
+                <button style="border-color: rgb(26, 26, 99);margin: 10px;border-radius: 5px;background-color: rgb(29, 69, 182);color: white;align-items: center;position: absolute;top: 52%;">view project</button>
+            </div>
+            <div class="col-6">
+                <img style="height: 350px;width: 250px;position: absolute;top: 30%;left: 55%;" src="photo_2026-06-08_22-07-17.jpg" alt="">
+            </div>
+        </div>
+    </section>
+    <section id="about" style="height: 790px;color: aliceblue;">
+        <h2 style="text-align: center;display: block;line-height: 140px;">About Me</h2>
+        <div class="row">
+            <div class="box">
+                <h5>Full Name : Pha Rothna</h5>
+                <h5>Gender : Male</h5>
+                <h5>DOB : 24 March 2026</h5>
+                <h5>Nation : Khmer Sot</h5>
+                <p>i am bad student never listeing lecturer when he explain</p>
+            </div>
+            <h2 style="text-align: center;display: block;line-height: 140px;">My skill</h2>
+            <div>
+                <div class="box2 col-3">
+                    <h6>HTML</h6>
+                </div>
+                <div class="box2 col-3">
+                    <h6>CSS</h6>
+                </div>
+                <div class="box2 col-3">
+                    <h6>Bootstrap</h6>
+                </div>
+                <div class="box2 col-2">
+                    <h6>Javascript</h6>
+                </div>
+            </div>
+            <div class="row">
+                <div class="img col-2">
+                    <img style="height: 240px;" src="1.jpg" alt="">
+                </div>
+                <div class="img col-2">
+                    <img style="height: 240px;" src="2.jpg" alt="">
+                </div>
+                <div class="img col-2">
+                    <img style="height: 240px;width: 250px;" src="3.jpg" alt="">
+                </div>
+                <div class="img col-1">
+                    <img style="height: 260px;float: right;" src="4.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="project" style="height: 790px;color: aliceblue;">
+        <h2 style="text-align: center;display: block;line-height: 140px;line-height: 380px;">My project</h2>
+        <div class="row">
+        <div class="img2 col-3">
+            <img style="height: 340px;border-radius: 10px;" src="12.jpg" alt="">
+            <h6>Project1</h6>
+            <p>simple</p>
+            </div>
+            <div class="img2 col-3">
+                <img style=" height: 340px;border-radius: 10px;" src="7.jpg" alt="">
+                <h6>Project1</h6>
+                <p>simple</p>
+            </div>
+            <div class="img2 col-3">
+                <img style="height: 340px;border-radius: 10px;" src="11.jpg" alt="">
+                <h6>Project1</h6>
+                <p>simple</p>
+            </div>
+        </div>
+        <footer class="box" style="text-align: center;">
+            <h2>Contact</h2>
+            <p>Email:tana0883520762@gmail.com</p>
+            <button style="background-color: rgb(26, 65, 148);color: aliceblue;border-radius: 7px;border-color: rgb(35, 35, 118);">send Message</button>
+        </footer>
+    </section>
+
+</body>
+</html>
